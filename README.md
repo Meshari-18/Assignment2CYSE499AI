@@ -26,15 +26,15 @@ numpy>=1.24.0
 
 1.  Create and activate a virtual environment.
 
-2.  Install the dependencies:
+2.  Run python -m venv .venv in the cmd
 
-    ``` bash
-    pip install -r requirements.txt
-    ```
+3.   run .venv\Scripts\python.exe -m pip install --upgrade pip in the termnial
 
-3.  Open `stage1_notebook.ipynb` in Jupyter Notebook or JupyterLab.
+4.  .venv\Scripts\python.exe -m pip install -r requirements.txt
 
-4.  Run the notebook cells in order to train and validate the model,
+5. Open `stage1_notebook.ipynb` in Jupyter Notebook or JupyterLab.
+
+6. Run the notebook cells to train and validate the model,
     save the checkpoint, and generate predictions for `public_test.csv`.
 
 ## Output

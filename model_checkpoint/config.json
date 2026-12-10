@@ -1,0 +1,9 @@
+{
+  "vocab_size": 7835,
+  "embed_dim": 128,
+  "hidden_dim": 64,
+  "max_len": 450,
+  "seed": 42,
+  "best_val_acc": 0.75,
+  "best_val_loss": 0.635821176899804
+}
